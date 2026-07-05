@@ -5,6 +5,17 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>Library</title>
  <link rel="stylesheet" href="styles.css">
+ <!-- fonts -->
+  <link rel="stylesheet" media="screen" href="https://fontlibrary.org//face/vshandprinted" type="text/css"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
 </head>
 <body>
  <div class="container">
@@ -15,38 +26,60 @@
 
   <!-- ---library--- -->
   <div class="library">
-   <ul>
-    <li>libro uno</li>
-    <li>libro dos</li>
-   </ul>
+   <table>
+    <caption>
+     books in library
+    </caption>
+    <tr>
+     <th>title</th>
+     <th>author</th>
+     <th>pages</th>
+     <th>readed</th>
+    </tr>
+    <tr>
+     <td>savages</td>
+     <td>eduard smith</td>
+     <td>465</td>
+     <td>yes</td>
+    </tr>
+    <tr>
+     <td>el lago de los cisnes</td>
+     <td>antonio prada</td>
+     <td>432</td>
+     <td>yes</td>
+    </tr>
+   </table>
   </div>
 
   <!-- ---form--- -->
-  <div class="form-content">
+  
    <form action="" class="form">
-    <fieldset>
-     <legend>Add a new book to the library</legend>
+    
+     <h3>Add a new book </h3>
 
-     <p>
+     <p class="title">
       <label for="title">Title:</label>
       <input type="text" id="title" name="title" required>
      </p>
-     <p>
+     <p class="author">
       <label for="author">Author:</label>
       <input type="text" id="author" name="author" required>
      </p>
-     <p>
+     <p class="pages"> 
       <label for="pages">Pages:</label>
       <input type="number" id="pages" name="pages" required>
      </p>
-     <p>
+     <p class="readed">
       <label for="readed">Readed:</label>
       <input type="radio" id="pages" name="pages" value="readed">
      </p>
-    </fieldset>
-     <button type="submit">Add to the library</button>
+    <div class="button">
+
+     <button type="submit">Add >>>
+     </button>
+    </div>
     </form>
-   </div>
+   
  </div>
  <script src="app.js"></script>
 </body>
