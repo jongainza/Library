@@ -1,0 +1,19 @@
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+.container{
+ height: 100vh;
+ display: grid;
+ grid-template-rows: 100px 1fr 200px;
+}
+
+.header{
+ display: flex;
+ justify-content: center;
+ 
+}
+input{
+ /* appearance: none; */
+}
